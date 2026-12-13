@@ -1,0 +1,9 @@
+# secrets and machine-specific settings
+.env
+
+# runtime output
+logs/
+reports/
+__pycache__/
+.pytest_cache/
+.venv/

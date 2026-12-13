@@ -1,0 +1,9 @@
+# appliance_dw ETL - Python 3.11 or later
+pandas>=2.2,<4.0
+SQLAlchemy>=2.0,<2.2
+PyMySQL>=1.1,<2.0
+psycopg2-binary>=2.9.9,<3.0
+python-dotenv>=1.0,<2.0
+tzdata>=2024.1          # time zone data; required on Windows for Africa/Cairo
+cryptography>=42.0      # PyMySQL needs it for MySQL 8 caching_sha2_password logins
+pytest>=8.0             # unit tests (tests/)
